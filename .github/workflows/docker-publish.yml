@@ -2,7 +2,7 @@
 name: Library Book Tracker Docker Build
 
 on:
-  push:
+  push: 
     branches:
       - main
 
